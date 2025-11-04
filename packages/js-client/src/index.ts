@@ -251,7 +251,7 @@ export class Storyblok {
     entity?: string,
     fetchOptions?: ISbCustomFetch,
   ): Promise<any[]> {
-    const perPage = params?.per_page || 25;
+    const perPage = params?.per_page || 100;
     const url = `/${slug}`.replace(/\/$/, '');
     const e = entity ?? url.substring(url.lastIndexOf('/') + 1);
     params.version = params.version || this.version;
